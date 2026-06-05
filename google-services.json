@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219098938859",
+    "project_id": "expoapp-6d0c9",
+    "storage_bucket": "expoapp-6d0c9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219098938859:android:3bce750e7f2d1277b8edae",
+        "android_client_info": {
+          "package_name": "com.anonymous.Expo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7BosjbMU7jWMO_ek2De_kcYkBEDLaCyM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
